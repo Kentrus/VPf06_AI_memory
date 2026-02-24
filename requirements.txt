@@ -1,0 +1,9 @@
+aiogram
+openai
+chromadb
+python-dotenv
+pdfplumber
+PyMuPDF
+python-docx
+easyocr
+Pillow

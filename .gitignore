@@ -1,0 +1,46 @@
+# Секреты и конфиг (никогда в репозиторий)
+.env
+.env.local
+.env.*.local
+
+# Данные проекта (локальные, не выгружать)
+*.db
+mindvault.db
+files/
+chroma_db/
+ChromaDB/
+
+# Виртуальное окружение
+venv/
+.venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Логи и кэш
+*.log
+.cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# IDE и ОС
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# EasyOCR / модели (если скачиваются в проект)
+.EasyOCR/
